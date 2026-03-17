@@ -25,5 +25,5 @@ I've spent the last decade at Meta and Atlassian figuring out why search metrics
 ## Links
 
 - [LinkedIn](https://linkedin.com/in/surahli)
-- [Portfolio](https://surahli123.github.io) *(coming soon)*
+- [Portfolio](https://surahli123.github.io)
 - surah123@gmail.com
